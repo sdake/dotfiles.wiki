@@ -2,10 +2,6 @@
 
 
 ```mermaid
----
-title: Benchmark Performance Metrics
----
-
 %%{init: {
   'theme': 'default',
   'themeVariables': {
@@ -24,10 +20,11 @@ barchart
     50K-Req "50K Requests" : 1.67
     50K-Out "50K Output Tokens" : 367.10
     50K-Tot "50K Total Tokens" : 786.97
+```
 
----
-title TTFT Analysis (ms)
----
+next:
+
+```mermaid
 barchart
     title Time to First Token
     direction TB
@@ -38,10 +35,11 @@ barchart
     50K-Mean "50K Mean" : 33665.81
     50K-Med "50K Median" : 19450.75
     50K-P99 "50K P99" : 83842.15
+```
 
----
-title Latency Analysis (ms)
----
+Latency analysis
+
+```mermaid
 barchart
     title Inter-token Latency
     direction TB
