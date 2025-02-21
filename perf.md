@@ -2,44 +2,13 @@
 
 
 ```mermaid
-barchart
-    title Throughput Analysis (requests/s & tokens/s)
-    direction TB
-    axes
-    10K-Req "10K Requests" : 1.98
-    10K-Out "10K Output Tokens" : 419.82
-    10K-Tot "10K Total Tokens" : 813.40
-    50K-Req "50K Requests" : 1.67
-    50K-Out "50K Output Tokens" : 367.10
-    50K-Tot "50K Total Tokens" : 786.97
-```
-
-second:
-
-```mermaid
-barchart
-    title Time to First Token
-    direction TB
-    axes
-    10K-Mean "10K Mean" : 20325.68
-    10K-Med "10K Median" : 13598.18
-    10K-P99 "10K P99" : 69689.96
-    50K-Mean "50K Mean" : 33665.81
-    50K-Med "50K Median" : 19450.75
-    50K-P99 "50K P99" : 83842.15
-```
-
-Third:
-
-```mermaid
-barchart
-    title Inter-token Latency
-    direction TB
-    axes
-    10K-Mean "10K Mean" : 151.35
-    10K-Med "10K Median" : 103.77
-    10K-P99 "10K P99" : 802.00
-    50K-Mean "50K Mean" : 134.84
-    50K-Med "50K Median" : 103.09
-    50K-P99 "50K P99" : 839.14
+xychart-beta
+    title "Sales Revenue"
+    x-axis [jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec]
+    y-axis "Revenue (in $)" 4000 --> 11000
+    bar-stacked "true"
+    bar "Series 1" [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    bar "Series 2" [10500, 11000, 10200, 9200, 8500, 7000, 6000, 5000, 6000, 7500, 8200, 9500]
+    line "Line A" [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    line "Line B" [10200, 9200, 8500, 7000, 6000, 5000, 6000, 7500, 8200, 9500, 10500, 11000]
 ```
