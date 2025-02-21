@@ -1,15 +1,7 @@
-
+# first
 
 
 ```mermaid
-%%{init: {
-  'theme': 'default',
-  'themeVariables': {
-    'primaryColor': '#0A0',
-    'secondaryColor': '#00A',
-    'tertiaryColor': '#A00'
-  }
-}}%%
 barchart
     title Throughput Analysis (requests/s & tokens/s)
     direction TB
@@ -22,7 +14,7 @@ barchart
     50K-Tot "50K Total Tokens" : 786.97
 ```
 
-next:
+second:
 
 ```mermaid
 barchart
@@ -37,7 +29,7 @@ barchart
     50K-P99 "50K P99" : 83842.15
 ```
 
-Latency analysis
+Third:
 
 ```mermaid
 barchart
