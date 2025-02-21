@@ -1,6 +1,11 @@
+
+
+
+```mermaid
 ---
 title: Benchmark Performance Metrics
 ---
+
 %%{init: {
   'theme': 'default',
   'themeVariables': {
@@ -47,3 +52,4 @@ barchart
     50K-Mean "50K Mean" : 134.84
     50K-Med "50K Median" : 103.09
     50K-P99 "50K P99" : 839.14
+```
